@@ -67,7 +67,7 @@ Zigbee датчик температуры 8х канальный для сен�
 
 ## Прошивка для данного датчика, как собрать ее и прошить.
 
-Прошивка для данного датчика собрана в конфигураторе [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/), а актуальный релиз программы PTVO тут [***LaRFS_CC2652_DS8X download***](https://ptvo.info/download/ptvo-firmware-laRFS_CC2652_DS8X.zip)
+Прошивка для данного датчика собрана в конфигураторе [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/), а актуальный релиз программы PTVO тут [***Latest download***](https://ptvo.info/download/ptvo-firmware-latest.zip)
 
 <div align="center">
 <img src="https://github.com/DIYZi/RFS_CC2652_DS8X/blob/main/images/RFS_DS8x_PTVO1.jpg"/>
