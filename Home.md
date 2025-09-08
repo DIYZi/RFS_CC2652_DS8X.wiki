@@ -110,9 +110,9 @@ Zigbee датчик температуры 8х канальный для сен�
 
 ## Видео гайд про это реле а также вся документация
 
-[![RFS_DS8x](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://youtu.be/9x90-iPccW8)  <sup>**- подробное видео о моем предыдущем релизе 8х канального датчика температуры от известного блогера Павла**</sup>
+[![RFS_DS8x](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=9x90-iPccW8&t)  <sup>**- подробное видео о моем предыдущем релизе 8х канального датчика температуры от известного блогера Павла**</sup>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/RFS_CC2652_DS8X/tree/main/files) <sup>**- Gerber/BOM/схема/Firmware/3D-case для всех кто желает самостоятельно изготовить этот реле**</sup>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/RFS_CC2652_DS8X/tree/main/files) <sup>**- Gerber/BOM/схема/Firmware/3D-case для всех кто желает самостоятельно изготовить этот датчик**</sup>
 
 [![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/ds8x_rf-bm-2652p2) <sup>**- полный открытый проект на EasyEDA**</sup>
 
